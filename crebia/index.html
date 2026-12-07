@@ -565,6 +565,10 @@ body{font-size:17px}
   .hero .hero-cta{margin-top:46px}
 }
 
+/* コースカード：文字を大きくしても画面からはみ出さないように */
+.courses{grid-template-columns:repeat(3,minmax(0,1fr))}
+@media(max-width:900px){.courses{grid-template-columns:1fr;max-width:440px}}
+
 /* 施術のこだわり（理由02）に移した「ゆるめて、めぐらせて、引き上げる」 */
 .r-motto{font-family:var(--mincho);font-size:clamp(18px,1.7vw,21px);font-weight:600;color:#4a4038;letter-spacing:.08em;margin:0 0 12px}
 .r-motto b{color:#a8813f;font-weight:700;border-bottom:2px solid #c8a86a;padding-bottom:1px}
