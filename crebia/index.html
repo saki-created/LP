@@ -569,6 +569,21 @@ body{font-size:17px}
 .courses{grid-template-columns:repeat(3,minmax(0,1fr))}
 @media(max-width:900px){.courses{grid-template-columns:1fr;max-width:440px}}
 
+/* ビフォーアフター：2症例＋説明 */
+.ba-cases{display:grid;gap:36px;max-width:760px;margin:0 auto}
+.ba-case{background:#fff;border:1px solid var(--line);border-radius:20px;overflow:hidden;box-shadow:var(--shadow)}
+.ba-case img{width:100%;display:block}
+.ba-info{padding:24px 28px 28px}
+.ba-who{display:inline-block;font-size:14px;font-weight:700;color:#8a6a33;letter-spacing:.08em;background:#f6efe1;border-radius:30px;padding:5px 16px;margin:0 0 16px}
+.ba-info dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:10px 18px;align-items:baseline}
+.ba-info dt{font-size:14px;font-weight:700;color:#a8813f;white-space:nowrap}
+.ba-info dd{margin:0;font-size:17px;line-height:1.85;color:#4a4038}
+@media(max-width:640px){
+  .ba-info{padding:20px 20px 24px}
+  .ba-info dl{grid-template-columns:1fr;gap:4px}
+  .ba-info dd{margin-bottom:12px}
+}
+
 /* 施術のこだわり（理由02）に移した「ゆるめて、めぐらせて、引き上げる」 */
 .r-motto{font-family:var(--mincho);font-size:clamp(18px,1.7vw,21px);font-weight:600;color:#4a4038;letter-spacing:.08em;margin:0 0 12px}
 .r-motto b{color:#a8813f;font-weight:700;border-bottom:2px solid #c8a86a;padding-bottom:1px}
@@ -668,11 +683,31 @@ body{font-size:17px}
     <p class="sec-label">BEFORE / AFTER</p>
     <h2 class="sec-title">手で、ここまで<span class="accent">変わる。</span></h2>
     <div class="sec-lead">機械を使わないオールハンドでも、フェイスライン・首元に、うれしい変化を。</div>
-    <div class="ba-main"><img src="images/ba-main.jpg" alt="施術前と施術後の比較（40代・フェイスライン）" loading="lazy"></div>
-    <div class="ba-grid">
-      <div class="ba-cell"><img src="images/ba-2.jpg" alt="ビフォーアフター フェイスライン" loading="lazy"></div>
-      <div class="ba-cell"><img src="images/ba-3.jpg" alt="ビフォーアフター 首・デコルテ" loading="lazy"></div>
-      <div class="ba-cell"><img src="images/ba-4.jpg" alt="ビフォーアフター 横顔" loading="lazy"></div>
+    <div class="ba-cases">
+      <article class="ba-case">
+        <img src="images/ba-case1.jpg" alt="40代のお客さま 施術前と施術後の横顔の比較" loading="lazy">
+        <div class="ba-info">
+          <p class="ba-who">40代のお客さま</p>
+          <dl>
+            <dt>お悩み</dt>
+            <dd>フェイスラインのたるみが気になる。</dd>
+            <dt>施術後の変化</dt>
+            <dd>あご下のもたつきが目立ちにくくなり、横顔の輪郭がはっきりした印象に。</dd>
+          </dl>
+        </div>
+      </article>
+      <article class="ba-case">
+        <img src="images/ba-case2.jpg" alt="40代のお客さま 施術前と施術後のあご下の比較" loading="lazy">
+        <div class="ba-info">
+          <p class="ba-who">40代のお客さま</p>
+          <dl>
+            <dt>お悩み</dt>
+            <dd>横から見たとき、あご下と首の境目がぼやけて見える。</dd>
+            <dt>施術後の変化</dt>
+            <dd>あご下と首の境目がすっきりと見え、あご先から耳の下へ続くラインがわかりやすくなりました。</dd>
+          </dl>
+        </div>
+      </article>
     </div>
     <p class="ba-note"><span class="nw">※写真は一例です。</span><span class="nw">効果の感じ方には</span><span class="nw">個人差があります。</span></p>
   </div>
