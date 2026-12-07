@@ -587,6 +587,34 @@ body{font-size:17px}
 /* 施術のこだわり（理由02）に移した「ゆるめて、めぐらせて、引き上げる」 */
 .r-motto{font-family:var(--mincho);font-size:clamp(18px,1.7vw,21px);font-weight:600;color:#4a4038;letter-spacing:.08em;margin:0 0 12px}
 .r-motto b{color:#a8813f;font-weight:700;border-bottom:2px solid #c8a86a;padding-bottom:1px}
+
+/* ===== ゴールドの文字に光沢（ぼかし・影は使わず、くっきりした金属のグラデーション） ===== */
+.callbar b,.sec-title .accent,.worry-intro b,.worry-item b,.worry-more span,.r-title b,.r-motto b,
+.trial .yen,.course-note b,.course .now,.prof-body .close,.faq-a b,.final h2 .accent,.voice-cap b,
+.hero .hero-inner .hero-promise,.ba-info dt{
+  background-image:linear-gradient(105deg,#8f6a2c 0%,#b8904c 22%,#dcbd7c 42%,#c39b55 56%,#a07a37 74%,#86632a 100%);
+  -webkit-background-clip:text;background-clip:text;
+  -webkit-text-fill-color:transparent;
+  -webkit-box-decoration-break:clone;box-decoration-break:clone}
+.course .now .init{-webkit-text-fill-color:#7a6f64}
+
+/* ===== 楕円のボタン：細いゴールドの二重フレームでエレガントに ===== */
+.hd-btn,.btn-main,.trial-btn,.btn-line,.ft-link,.float-cta a{position:relative}
+/* 外側の細いゴールドの線（ボタンから少し離して一周） */
+.hd-btn::after,.btn-main::after,.trial-btn::after,.btn-line::after,.ft-link::after,.float-cta a::after{
+  content:"";position:absolute;inset:-5px;border-radius:inherit;border:1px solid rgba(200,168,106,.6);pointer-events:none;transition:inset .3s,border-color .3s}
+.hd-btn::after,.float-cta a::after{inset:-4px}
+.hd-btn:hover::after,.btn-main:hover::after,.trial-btn:hover::after,.btn-line:hover::after,.ft-link:hover::after{inset:-7px;border-color:rgba(200,168,106,.9)}
+/* ゴールドのボタン：光沢のあるグラデーション＋内側の白いヘアライン */
+.hd-btn,.btn-main,.trial-btn,.ft-link.book,.float-cta .fbook{
+  background:linear-gradient(120deg,#b98f4a 0%,#d6b674 34%,#ecd7a2 48%,#cfa964 62%,#a98140 100%);
+  box-shadow:inset 0 0 0 1px rgba(255,255,255,.55),inset 0 1px 0 rgba(255,255,255,.7),0 8px 22px rgba(170,130,60,.28)}
+.hd-btn,.btn-main,.trial-btn,.ft-link.book,.float-cta .fbook{color:#fff;text-shadow:none}
+/* 白いボタン：ゴールドの細いふち */
+.btn-line,.float-cta .fline{border:1px solid rgba(200,168,106,.75);box-shadow:inset 0 0 0 3px #fff,inset 0 0 0 4px rgba(200,168,106,.28),0 6px 18px rgba(120,100,70,.1)}
+/* フッター（濃い背景）の枠線ボタン */
+.ft-link:not(.book){border-color:rgba(200,168,106,.55)}
+.ft-link:not(.book)::after{border-color:rgba(200,168,106,.35)}
 </style>
 </head>
 <body>
